@@ -7,10 +7,16 @@ public class Actividad05 {
         Scanner input = new Scanner(System.in);
         int total = 0;
         int value = 0;
+
         while (value != -1) {
             value = input.nextInt();
-            total += value;
+
+            if (value != -1) {
+                total += value;
+            }
         }
+
         System.out.println("Suma: " + total);
+        input.close();
     }
 }
