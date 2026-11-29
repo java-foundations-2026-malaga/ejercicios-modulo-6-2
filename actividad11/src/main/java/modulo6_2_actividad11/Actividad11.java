@@ -5,6 +5,18 @@ import java.util.Scanner;
 public class Actividad11 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        // TODO: suma diez números.
+
+        int contador = 1;
+        int suma = 0;
+
+        do {
+            int numero = input.nextInt();
+            suma += numero;
+            contador++;
+        } while (contador <= 10);
+
+        System.out.println("Suma: " + suma);
+
+        input.close();
     }
 }
